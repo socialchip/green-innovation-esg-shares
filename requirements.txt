@@ -1,0 +1,15 @@
+# CAES — Composite AI-ESG Scoring Framework
+# Requirements (Python 3.10+)
+# Pin versions for reproducibility
+
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+catboost>=1.2.2
+shap>=0.44.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+jupyter>=1.0.0
+ipykernel>=6.25.0
